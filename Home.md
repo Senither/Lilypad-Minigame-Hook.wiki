@@ -6,7 +6,7 @@ Lilypad Minigame Hook is one of two parts of the Lilypad Minigame network, the o
 Lilypad Minigame Hook has a simple and easy to use API which makes it easy for developers to register their own placeholders.
 
 ## API Overview
- - Placeholders
+ - [Placeholders](https://github.com/Senither/Lilypad-Minigame-Hook/wiki/API---Placeholders)
  - Server Display Mode
  - Network Teleport(Transfer) Player
 
