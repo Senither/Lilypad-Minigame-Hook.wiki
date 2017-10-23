@@ -8,7 +8,7 @@ Lilypad Minigame Hook has a simple and easy to use API which makes it easy for d
 ## API Overview
  - [Placeholders](https://github.com/Senither/Lilypad-Minigame-Hook/wiki/API---Placeholders)
  - [Server Display Mode](https://github.com/Senither/Lilypad-Minigame-Hook/wiki/API---Display-Modes)
- - Network Teleport(Transfer) Player
+ - [Network Player Transfer (Network teleporting)](https://github.com/Senither/Lilypad-Minigame-Hook/wiki/API---Network-Player-Transfer)
 
 Every API method can the accessed via the Minigame API class found at the package below:
 
