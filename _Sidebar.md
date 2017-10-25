@@ -1,0 +1,10 @@
+# API Overview
+## [Placeholders](https://github.com/Senither/Lilypad-Minigame-Hook/wiki/API---Placeholders)
+ - [Register placeholders](https://github.com/Senither/Lilypad-Minigame-Hook/wiki/API---Placeholders#register-placeholders)
+ - [Get the amount of existing placeholders](https://github.com/Senither/Lilypad-Minigame-Hook/wiki/API---Placeholders#get-the-amount-of-existing-placeholders)
+ - [Get the placeholders already registered](https://github.com/Senither/Lilypad-Minigame-Hook/wiki/API---Placeholders#get-the-placeholders-already-registered)
+## [Server Display Mode](https://github.com/Senither/Lilypad-Minigame-Hook/wiki/API---Display-Modes)
+ - [Set display status](https://github.com/Senither/Lilypad-Minigame-Hook/wiki/API---Display-Modes#set-display-status)
+ - [Get display status](https://github.com/Senither/Lilypad-Minigame-Hook/wiki/API---Display-Modes#get-display-status)
+## [Network Player Transfer](https://github.com/Senither/Lilypad-Minigame-Hook/wiki/API---Network-Player-Transfer)
+ - [Moving players between servers](https://github.com/Senither/Lilypad-Minigame-Hook/wiki/API---Network-Player-Transfer#moving-players-between-servers)
